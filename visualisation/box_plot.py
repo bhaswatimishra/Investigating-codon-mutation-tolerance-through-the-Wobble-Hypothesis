@@ -14,4 +14,4 @@ sns.boxplot(data = new_data,
             )
 print("Mean data:", new_data.groupby("position of mutation")["grantham distance"].mean())
 print("Median data:", new_data.groupby("position of mutation")["grantham distance"].median())
-print("Value counts:", new_data.value_counts())
+
