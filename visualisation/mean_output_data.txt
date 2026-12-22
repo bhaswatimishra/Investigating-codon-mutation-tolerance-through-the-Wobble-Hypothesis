@@ -1,0 +1,10 @@
+Mean data: position of mutation
+1    78.074074
+2    99.384615
+3    74.285714
+Name: grantham distance, dtype: float64
+Median data: position of mutation
+1    68.0
+2    97.0
+3    45.0
+Name: grantham distance, dtype: float64
